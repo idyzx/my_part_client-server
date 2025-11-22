@@ -1,0 +1,15 @@
+# Compilados de Java
+*.class
+
+# Carpetas generadas
+bin/
+out/
+build/
+target/
+
+# Config VS Code
+.vscode/
+
+# Archivos temporales
+.DS_Store
+*.log
